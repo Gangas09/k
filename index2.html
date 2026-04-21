@@ -1,0 +1,1938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFuture Academy | Academic Excellence & Career Success</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Professional Education Color Palette */
+            --primary-blue: #2563eb;
+            --primary-dark: #1e40af;
+            --secondary-teal: #0d9488;
+            --accent-orange: #f97316;
+            --accent-purple: #7c3aed;
+            --neutral-light: #f8fafc;
+            --neutral-white: #ffffff;
+            --neutral-gray: #64748b;
+            --neutral-dark: #1e293b;
+            --success-green: #10b981;
+            --warning-yellow: #f59e0b;
+            
+            /* Typography */
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            /* Spacing */
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2.5rem;
+            --space-xl: 4rem;
+            --space-xxl: 6rem;
+            
+            /* Shadows */
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.12);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+            
+            /* Border Radius */
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+            
+            /* Transitions */
+            --transition-fast: 150ms ease;
+            --transition-normal: 250ms ease;
+            --transition-slow: 350ms ease;
+        }
+        
+        /* CSS Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--neutral-dark);
+            background-color: var(--neutral-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--neutral-dark);
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: var(--space-lg);
+        }
+        
+        h3 {
+            font-size: 1.75rem;
+        }
+        
+        p {
+            margin-bottom: var(--space-md);
+            color: var(--neutral-gray);
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color var(--transition-fast);
+        }
+        
+        ul, ol {
+            list-style-position: inside;
+            margin-bottom: var(--space-md);
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        button, .btn {
+            cursor: pointer;
+            transition: all var(--transition-normal);
+            border: none;
+            font-family: var(--font-body);
+            font-weight: 500;
+        }
+        
+        section {
+            padding: var(--space-xl) 0;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-lg);
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--neutral-gray);
+            max-width: 700px;
+            margin: 0 auto var(--space-lg);
+        }
+        
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+        
+        .text-primary {
+            color: var(--primary-blue);
+        }
+        
+        .text-secondary {
+            color: var(--secondary-teal);
+        }
+        
+        .bg-white {
+            background-color: var(--neutral-white);
+        }
+        
+        .bg-light {
+            background-color: var(--neutral-light);
+        }
+        
+        .flex {
+            display: flex;
+        }
+        
+        .flex-between {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .flex-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .grid {
+            display: grid;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.875rem 1.75rem;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            font-size: 1rem;
+            gap: var(--space-xs);
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--neutral-white);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-secondary {
+            background-color: var(--secondary-teal);
+            color: var(--neutral-white);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #0b776f;
+            transform: translateY(-2px);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+        
+        .btn-outline:hover {
+            background-color: rgba(37, 99, 235, 0.05);
+        }
+        
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--neutral-white);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-blue);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--neutral-white);
+            font-size: 1.5rem;
+        }
+        
+        .logo-text {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--neutral-dark);
+        }
+        
+        .logo-text span {
+            color: var(--primary-blue);
+        }
+        
+        nav ul {
+            display: flex;
+            gap: var(--space-lg);
+        }
+        
+        nav li {
+            list-style: none;
+        }
+        
+        nav a {
+            font-weight: 500;
+            color: var(--neutral-dark);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+        
+        nav a:hover {
+            color: var(--primary-blue);
+        }
+        
+        nav a.active {
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+        
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary-blue);
+            border-radius: var(--radius-full);
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+        }
+        
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--neutral-dark);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding-top: 8rem;
+            padding-bottom: var(--space-xxl);
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            align-items: center;
+        }
+        
+        .hero-content h1 {
+            margin-bottom: var(--space-md);
+            color: var(--neutral-dark);
+        }
+        
+        .hero-content h1 span {
+            color: var(--primary-blue);
+        }
+        
+        .hero-description {
+            font-size: 1.1rem;
+            margin-bottom: var(--space-lg);
+            color: var(--neutral-gray);
+        }
+        
+        .hero-actions {
+            display: flex;
+            gap: var(--space-md);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .quick-courses {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-sm);
+        }
+        
+        .course-tag {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-full);
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--neutral-dark);
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-fast);
+        }
+        
+        .course-tag:hover {
+            background-color: var(--primary-blue);
+            color: var(--neutral-white);
+            transform: translateY(-2px);
+        }
+        
+        .hero-visual {
+            position: relative;
+        }
+        
+        .hero-image {
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+        }
+        
+        .stats-overlay {
+            position: absolute;
+            bottom: -1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-md);
+            padding: var(--space-md);
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            gap: var(--space-lg);
+            width: 80%;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 0.25rem;
+        }
+        
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--neutral-gray);
+        }
+        
+        /* Courses Section */
+        .courses {
+            background-color: var(--neutral-white);
+        }
+        
+        .course-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: var(--space-sm);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            background-color: var(--neutral-light);
+            border-radius: var(--radius-full);
+            font-weight: 500;
+            color: var(--neutral-gray);
+            transition: all var(--transition-fast);
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--primary-blue);
+            color: var(--neutral-white);
+        }
+        
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: var(--space-lg);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .course-card {
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .course-header {
+            padding: var(--space-md);
+            background-color: var(--neutral-light);
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .course-category {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background-color: var(--primary-blue);
+            color: var(--neutral-white);
+            border-radius: var(--radius-full);
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .course-title {
+            font-size: 1.25rem;
+            margin-bottom: var(--space-xs);
+        }
+        
+        .course-duration {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+            color: var(--neutral-gray);
+            font-size: 0.875rem;
+        }
+        
+        .course-body {
+            padding: var(--space-md);
+        }
+        
+        .course-features {
+            margin-bottom: var(--space-md);
+        }
+        
+        .course-feature {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+        
+        .course-feature i {
+            color: var(--success-green);
+        }
+        
+        .course-footer {
+            padding: var(--space-md);
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .course-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--neutral-dark);
+        }
+        
+        .course-price span {
+            font-size: 0.875rem;
+            color: var(--neutral-gray);
+            font-weight: 400;
+        }
+        
+        /* Faculty Section */
+        .faculty {
+            background-color: var(--neutral-light);
+        }
+        
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .faculty-card {
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: all var(--transition-normal);
+        }
+        
+        .faculty-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .faculty-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .faculty-info {
+            padding: var(--space-md);
+        }
+        
+        .faculty-name {
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+        }
+        
+        .faculty-subject {
+            color: var(--primary-blue);
+            font-weight: 500;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .faculty-qualification {
+            color: var(--neutral-gray);
+            font-size: 0.9rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .faculty-bio {
+            font-size: 0.9rem;
+            color: var(--neutral-gray);
+            margin-bottom: var(--space-md);
+        }
+        
+        /* Achievements Section */
+        .achievements {
+            background-color: var(--neutral-white);
+        }
+        
+        .achievement-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--space-lg);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .achievement-stat {
+            text-align: center;
+            padding: var(--space-md);
+            background-color: var(--neutral-light);
+            border-radius: var(--radius-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .achievement-stat:hover {
+            background-color: var(--primary-blue);
+            color: var(--neutral-white);
+            transform: translateY(-5px);
+        }
+        
+        .achievement-stat:hover .stat-number,
+        .achievement-stat:hover .stat-label {
+            color: var(--neutral-white);
+        }
+        
+        .achievement-stat .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+        }
+        
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .testimonial-card {
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-lg);
+            padding: var(--space-lg);
+            box-shadow: var(--shadow-md);
+            border: 1px solid #e2e8f0;
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--primary-blue);
+            opacity: 0.1;
+            font-family: serif;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: var(--space-md);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+        
+        .author-info p {
+            font-size: 0.875rem;
+            margin-bottom: 0;
+            color: var(--neutral-gray);
+        }
+        
+        /* Learning Platform Section */
+        .platform {
+            background-color: var(--neutral-light);
+        }
+        
+        .platform-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .platform-feature {
+            text-align: center;
+            padding: var(--space-lg);
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .platform-feature:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(37, 99, 235, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--space-md);
+            color: var(--primary-blue);
+            font-size: 1.75rem;
+        }
+        
+        /* Media Section */
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .media-card {
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .media-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .media-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        
+        .media-content {
+            padding: var(--space-md);
+        }
+        
+        .media-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.875rem;
+            color: var(--neutral-gray);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .media-title {
+            font-size: 1.1rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .media-excerpt {
+            font-size: 0.9rem;
+            color: var(--neutral-gray);
+            margin-bottom: var(--space-md);
+        }
+        
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-dark) 100%);
+            color: var(--neutral-white);
+            text-align: center;
+            padding: var(--space-xxl) 0;
+        }
+        
+        .cta h2 {
+            color: var(--neutral-white);
+            margin-bottom: var(--space-md);
+        }
+        
+        .cta p {
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 700px;
+            margin: 0 auto var(--space-xl);
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-md);
+            flex-wrap: wrap;
+        }
+        
+        .btn-light {
+            background-color: var(--neutral-white);
+            color: var(--primary-blue);
+        }
+        
+        .btn-light:hover {
+            background-color: #f1f5f9;
+            transform: translateY(-2px);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--neutral-dark);
+            color: var(--neutral-white);
+            padding: var(--space-xl) 0;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .footer-col h3 {
+            color: var(--neutral-white);
+            font-size: 1.25rem;
+            margin-bottom: var(--space-md);
+        }
+        
+        .footer-links li {
+            list-style: none;
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-links a {
+            color: #cbd5e1;
+            transition: color var(--transition-fast);
+        }
+        
+        .footer-links a:hover {
+            color: var(--neutral-white);
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            color: #cbd5e1;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--space-md);
+            margin-top: var(--space-md);
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition-fast);
+        }
+        
+        .social-link:hover {
+            background-color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: var(--space-lg);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #94a3b8;
+            font-size: 0.875rem;
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal.active {
+            display: flex;
+        }
+        
+        .modal-content {
+            background-color: var(--neutral-white);
+            border-radius: var(--radius-lg);
+            width: 90%;
+            max-width: 500px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .modal-header {
+            padding: var(--space-md);
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--neutral-gray);
+            cursor: pointer;
+        }
+        
+        .modal-body {
+            padding: var(--space-md);
+        }
+        
+        .form-group {
+            margin-bottom: var(--space-md);
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 0.875rem;
+            border: 1px solid #cbd5e1;
+            border-radius: var(--radius-md);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: border-color var(--transition-fast);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+        }
+        
+        /* Mobile Responsiveness */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.75rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-actions {
+                justify-content: center;
+            }
+            
+            .stats-overlay {
+                width: 90%;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.25rem;
+            }
+            
+            h2 {
+                font-size: 1.75rem;
+            }
+            
+            .mobile-toggle {
+                display: block;
+            }
+            
+            nav ul {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: var(--neutral-white);
+                flex-direction: column;
+                align-items: center;
+                padding: var(--space-lg);
+                box-shadow: var(--shadow-md);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: all var(--transition-normal);
+                z-index: 999;
+            }
+            
+            nav ul.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            
+            .header-actions .btn {
+                display: none;
+            }
+            
+            .hero-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .stats-overlay {
+                flex-direction: column;
+                gap: var(--space-md);
+                width: 80%;
+            }
+            
+            .course-grid, .faculty-grid, .testimonials, .platform-features, .media-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 var(--space-md);
+            }
+            
+            section {
+                padding: var(--space-lg) 0;
+            }
+            
+            .hero {
+                padding-top: 6rem;
+            }
+            
+            .stats-overlay {
+                position: relative;
+                bottom: 0;
+                left: 0;
+                transform: none;
+                width: 100%;
+                margin-top: var(--space-lg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">Edu<span>Future</span> Academy</div>
+            </div>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#faculty">Faculty</a></li>
+                    <li><a href="#media">Media</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#login" class="btn btn-outline" id="loginBtn">Login</a>
+                <a href="#enroll" class="btn btn-primary">Enroll Now</a>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Academic Excellence <span>Meets Career Success</span></h1>
+                <p class="hero-description">
+                    We provide comprehensive learning solutions that combine school curriculum mastery with 
+                    competitive exam preparation. Join 10,000+ successful students who have achieved their academic and career goals.
+                </p>
+                <div class="hero-actions">
+                    <a href="#courses" class="btn btn-primary">Explore Courses</a>
+                    <a href="#demo" class="btn btn-outline">Book Free Demo</a>
+                </div>
+                <div class="quick-courses">
+                    <a href="#jee" class="course-tag">JEE Preparation</a>
+                    <a href="#neet" class="course-tag">NEET 2025</a>
+                    <a href="#12science" class="course-tag">12th Science</a>
+                    <a href="#cuet" class="course-tag">CUET 2025</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Students learning in a classroom">
+                </div>
+                <div class="stats-overlay">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="10000">0</div>
+                        <div class="stat-label">Students Enrolled</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="95">0</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="200">0</div>
+                        <div class="stat-label">Expert Faculty</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Learning Programs</h2>
+                <p class="section-subtitle">
+                    Choose from our structured courses designed for academic excellence and competitive success.
+                    Each program includes recorded lectures, live classes, study materials, and regular assessments.
+                </p>
+            </div>
+            
+            <div class="course-filters">
+                <button class="filter-btn active" data-filter="all">All Programs</button>
+                <button class="filter-btn" data-filter="school">School Education</button>
+                <button class="filter-btn" data-filter="competitive">Competitive Exams</button>
+                <button class="filter-btn" data-filter="integrated">Integrated Programs</button>
+                <button class="filter-btn" data-filter="skill">Skill Development</button>
+            </div>
+            
+            <div class="course-grid">
+                <!-- 12th Science Course -->
+                <div class="course-card" data-category="school">
+                    <div class="course-header">
+                        <span class="course-category">Class 9-12</span>
+                        <h3 class="course-title">12th Science (PCM/PCB)</h3>
+                        <div class="course-duration">
+                            <i class="far fa-clock"></i> 10 Months Program
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <p>Complete preparation for CBSE/State Boards with focus on concept clarity and application.</p>
+                        <div class="course-features">
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Physics, Chemistry, Biology/Mathematics</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Chapter-wise tests & revision</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Practical & project guidance</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Doubt solving sessions</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <div class="course-price">₹24,999 <span>/year</span></div>
+                        <a href="#enroll" class="btn btn-secondary">Enroll Now</a>
+                    </div>
+                </div>
+                
+                <!-- JEE Preparation Course -->
+                <div class="course-card" data-category="competitive">
+                    <div class="course-header">
+                        <span class="course-category">Engineering</span>
+                        <h3 class="course-title">JEE Main & Advanced 2025</h3>
+                        <div class="course-duration">
+                            <i class="far fa-clock"></i> 12 Months Intensive
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <p>Comprehensive preparation for IIT-JEE with focus on problem-solving and analytical skills.</p>
+                        <div class="course-features">
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Physics, Chemistry, Mathematics</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>10,000+ practice problems</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>40+ full mock tests</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Personalized mentoring</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <div class="course-price">₹49,999 <span>/year</span></div>
+                        <a href="#enroll" class="btn btn-secondary">Enroll Now</a>
+                    </div>
+                </div>
+                
+                <!-- NEET Preparation Course -->
+                <div class="course-card" data-category="competitive">
+                    <div class="course-header">
+                        <span class="course-category">Medical</span>
+                        <h3 class="course-title">NEET 2025 Complete Course</h3>
+                        <div class="course-duration">
+                            <i class="far fa-clock"></i> 12 Months Program
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <p>Medical entrance preparation with NCERT-focused approach and extensive practice.</p>
+                        <div class="course-features">
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Biology, Chemistry, Physics</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>NCERT-based learning</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>30,000+ practice questions</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Previous year paper analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <div class="course-price">₹44,999 <span>/year</span></div>
+                        <a href="#enroll" class="btn btn-secondary">Enroll Now</a>
+                    </div>
+                </div>
+                
+                <!-- Integrated Program -->
+                <div class="course-card" data-category="integrated">
+                    <div class="course-header">
+                        <span class="course-category">Integrated</span>
+                        <h3 class="course-title">12th + JEE/NEET Integrated</h3>
+                        <div class="course-duration">
+                            <i class="far fa-clock"></i> 18 Months Program
+                        </div>
+                    </div>
+                    <div class="course-body">
+                        <p>Dual preparation for board exams and competitive entrance exams simultaneously.</p>
+                        <div class="course-features">
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Board + JEE/NEET syllabus</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Time management strategies</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Dedicated success manager</span>
+                            </div>
+                            <div class="course-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Weekly progress tracking</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <div class="course-price">₹64,999 <span>/year</span></div>
+                        <a href="#enroll" class="btn btn-secondary">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#all-courses" class="btn btn-outline">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="faculty">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our Expert Faculty</h2>
+                <p class="section-subtitle">
+                    Learn from India's top educators with decades of teaching experience and proven track records
+                    of producing top rankers in various competitive examinations.
+                </p>
+            </div>
+            
+            <div class="faculty-grid">
+                <div class="faculty-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Dr. Sharma" class="faculty-img">
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Dr. Rajesh Sharma</h3>
+                        <p class="faculty-subject">Physics Expert</p>
+                        <p class="faculty-qualification">PhD (IIT Delhi), 15+ Years Experience</p>
+                        <p class="faculty-bio">Specialized in Mechanics and Modern Physics. Mentored 50+ IIT rankers.</p>
+                        <a href="#profile" class="btn btn-outline">View Profile</a>
+                    </div>
+                </div>
+                
+                <div class="faculty-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Prof. Gupta" class="faculty-img">
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Prof. Anjali Gupta</h3>
+                        <p class="faculty-subject">Chemistry Expert</p>
+                        <p class="faculty-qualification">MSc (Organic Chemistry), 12+ Years Experience</p>
+                        <p class="faculty-bio">Expert in Organic Chemistry mechanisms and problem-solving techniques.</p>
+                        <a href="#profile" class="btn btn-outline">View Profile</a>
+                    </div>
+                </div>
+                
+                <div class="faculty-card">
+                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Dr. Verma" class="faculty-img">
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Dr. Sanjay Verma</h3>
+                        <p class="faculty-subject">Mathematics Expert</p>
+                        <p class="faculty-qualification">PhD (Mathematics), 18+ Years Experience</p>
+                        <p class="faculty-bio">Specialized in Calculus and Algebra. Known for simplified teaching methods.</p>
+                        <a href="#profile" class="btn btn-outline">View Profile</a>
+                    </div>
+                </div>
+                
+                <div class="faculty-card">
+                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Dr. Patel" class="faculty-img">
+                    <div class="faculty-info">
+                        <h3 class="faculty-name">Dr. Meera Patel</h3>
+                        <p class="faculty-subject">Biology Expert</p>
+                        <p class="faculty-qualification">MSc (Biotechnology), 10+ Years Experience</p>
+                        <p class="faculty-bio">Specialized in Human Physiology and Genetics. NEET top ranker producer.</p>
+                        <a href="#profile" class="btn btn-outline">View Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Achievements & Results</h2>
+                <p class="section-subtitle">
+                    Proven track record of academic excellence with thousands of successful students across various examinations.
+                </p>
+            </div>
+            
+            <div class="achievement-stats">
+                <div class="achievement-stat">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">IIT Selections</div>
+                </div>
+                <div class="achievement-stat">
+                    <div class="stat-number" data-target="300">0</div>
+                    <div class="stat-label">Medical Selections</div>
+                </div>
+                <div class="achievement-stat">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Board Pass Percentage</div>
+                </div>
+                <div class="achievement-stat">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">Student Satisfaction</div>
+                </div>
+            </div>
+            
+            <h3 class="text-center" style="margin-bottom: var(--space-lg);">Student Testimonials</h3>
+            
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "The integrated program helped me balance my board exams and JEE preparation effectively.
+                        The faculty's guidance and regular tests were instrumental in my AIR 247 rank."
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Rahul Mehta</h4>
+                            <p>JEE Advanced AIR 247</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "The biology faculty's teaching method made complex topics easy to understand.
+                        The regular mock tests exactly mirrored the NEET pattern, which helped me secure AIR 412."
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Priya Singh</h4>
+                            <p>NEET AIR 412</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "As a 12th Science student, the course helped me score 95% in boards while also building
+                        a strong foundation for my engineering entrance exams. The study material was excellent."
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Amit" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Amit Kumar</h4>
+                            <p>95% in CBSE Boards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Platform Section -->
+    <section class="platform">
+        <div class="container">
+            <div class="section-header">
+                <h2>Blended Learning Platform</h2>
+                <p class="section-subtitle">
+                    Our technology-powered platform combines the best of live and recorded learning with interactive tools
+                    for comprehensive understanding and progress tracking.
+                </p>
+            </div>
+            
+            <div class="platform-features">
+                <div class="platform-feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Recorded Lectures</h3>
+                    <p>High-quality video lectures available 24/7 with lifetime access for revision.</p>
+                </div>
+                
+                <div class="platform-feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-broadcast-tower"></i>
+                    </div>
+                    <h3>Live Interactive Classes</h3>
+                    <p>Real-time classes with Q&A sessions, polls, and interactive whiteboards.</p>
+                </div>
+                
+                <div class="platform-feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-download"></i>
+                    </div>
+                    <h3>Study Material</h3>
+                    <p>Comprehensive notes, practice sheets, and question banks in downloadable format.</p>
+                </div>
+                
+                <div class="platform-feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Progress Tracking</h3>
+                    <p>Detailed analytics and performance reports to monitor your improvement.</p>
+                </div>
+                
+                <div class="platform-feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>Doubt Solving</h3>
+                    <p>24/7 doubt resolution through chat, forum, and dedicated doubt sessions.</p>
+                </div>
+                
+                <div class="platform-feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App</h3>
+                    <p>Learn on the go with our dedicated mobile application for iOS and Android.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="media">
+        <div class="container">
+            <div class="section-header">
+                <h2>Learning Resources & Updates</h2>
+                <p class="section-subtitle">
+                    Stay updated with the latest educational content, free resources, and important announcements.
+                </p>
+            </div>
+            
+            <div class="media-grid">
+                <div class="media-card">
+                    <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Study Tips" class="media-image">
+                    <div class="media-content">
+                        <div class="media-meta">
+                            <span><i class="far fa-calendar"></i> May 15, 2023</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3 class="media-title">10 Effective Study Techniques for JEE Aspirants</h3>
+                        <p class="media-excerpt">Discover proven methods to maximize your study efficiency and retention for competitive exams.</p>
+                        <a href="#readmore" class="btn btn-outline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="media-card">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Webinar" class="media-image">
+                    <div class="media-content">
+                        <div class="media-meta">
+                            <span><i class="far fa-calendar"></i> June 2, 2023</span>
+                            <span>Webinar</span>
+                        </div>
+                        <h3 class="media-title">Free Webinar: NEET 2025 Preparation Strategy</h3>
+                        <p class="media-excerpt">Join our expert faculty for a comprehensive strategy session for NEET 2025 preparation.</p>
+                        <a href="#register" class="btn btn-primary">Register Now</a>
+                    </div>
+                </div>
+                
+                <div class="media-card">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Success Story" class="media-image">
+                    <div class="media-content">
+                        <div class="media-meta">
+                            <span><i class="far fa-calendar"></i> April 28, 2023</span>
+                            <span>Success Story</span>
+                        </div>
+                        <h3 class="media-title">From Average to Top Ranker: Rohan's Journey</h3>
+                        <p class="media-excerpt">How consistent effort and right guidance helped Rohan achieve AIR 512 in JEE Advanced.</p>
+                        <a href="#readmore" class="btn btn-outline">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Start Your Success Journey?</h2>
+            <p>Join thousands of successful students who have transformed their academic careers with EduFuture Academy. Get personalized guidance, comprehensive study material, and expert faculty support.</p>
+            <div class="cta-buttons">
+                <a href="#enroll" class="btn btn-light">Enroll Now</a>
+                <a href="#demo" class="btn btn-outline" style="border-color: white; color: white;">Book Free Demo Class</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: var(--space-md);">
+                        <div class="logo-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="logo-text">Edu<span>Future</span> Academy</div>
+                    </div>
+                    <p>Providing quality education and career guidance since 2010. Empowering students to achieve academic excellence and career success.</p>
+                    <div class="social-links">
+                        <a href="#facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#twitter" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#youtube" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#linkedin" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#courses">All Courses</a></li>
+                        <li><a href="#faculty">Our Faculty</a></li>
+                        <li><a href="#results">Results</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Popular Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="#jee">JEE Main & Advanced</a></li>
+                        <li><a href="#neet">NEET UG Preparation</a></li>
+                        <li><a href="#12science">Class 12 Science</a></li>
+                        <li><a href="#12arts">Class 12 Arts</a></li>
+                        <li><a href="#cuet">CUET Preparation</a></li>
+                        <li><a href="#olympiads">Olympiad Foundation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Education Street, Knowledge City, Delhi 110001</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@edufutureacademy.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Sat: 9:00 AM - 7:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 EduFuture Academy. All Rights Reserved. | <a href="#privacy" style="color: #94a3b8;">Privacy Policy</a> | <a href="#terms" style="color: #94a3b8;">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Login to Your Account</h3>
+                <button class="modal-close" id="closeLogin">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail" class="form-label">Email Address</label>
+                        <input type="email" id="loginEmail" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword" class="form-label">Password</label>
+                        <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <input type="checkbox" id="rememberMe">
+                            <label for="rememberMe">Remember me</label>
+                        </div>
+                        <a href="#forgot" style="color: var(--primary-blue);">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+                </form>
+                <p style="text-align: center; margin-top: var(--space-md);">
+                    Don't have an account? <a href="#register" style="color: var(--primary-blue); font-weight: 500;">Register here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enrollment Modal -->
+    <div class="modal" id="enrollModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Start Your Learning Journey</h3>
+                <button class="modal-close" id="closeEnroll">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="enrollForm">
+                    <div class="form-group">
+                        <label for="fullName" class="form-label">Full Name</label>
+                        <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="enrollEmail" class="form-label">Email Address</label>
+                        <input type="email" id="enrollEmail" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="courseSelect" class="form-label">Select Course</label>
+                        <select id="courseSelect" class="form-control" required>
+                            <option value="">Choose a course</option>
+                            <option value="12science">12th Science (PCM/PCB)</option>
+                            <option value="jee">JEE Main & Advanced 2025</option>
+                            <option value="neet">NEET 2025 Complete Course</option>
+                            <option value="integrated">12th + JEE/NEET Integrated</option>
+                            <option value="cuet">CUET 2025 Preparation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Additional Message (Optional)</label>
+                        <textarea id="message" class="form-control" rows="3" placeholder="Any specific requirements or questions..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enrollment Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-float" style="position: fixed; bottom: 30px; right: 30px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: var(--shadow-lg); z-index: 1000;">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Navigation Toggle
+            const mobileToggle = document.getElementById('mobileToggle');
+            const navMenu = document.getElementById('navMenu');
+            
+            mobileToggle.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                mobileToggle.innerHTML = navMenu.classList.contains('active') 
+                    ? '<i class="fas fa-times"></i>' 
+                    : '<i class="fas fa-bars"></i>';
+            });
+            
+            // Close mobile nav when clicking a link
+            document.querySelectorAll('nav a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+            
+            // Modal Handling
+            const loginBtn = document.getElementById('loginBtn');
+            const loginModal = document.getElementById('loginModal');
+            const closeLogin = document.getElementById('closeLogin');
+            
+            const enrollBtns = document.querySelectorAll('a[href="#enroll"]');
+            const enrollModal = document.getElementById('enrollModal');
+            const closeEnroll = document.getElementById('closeEnroll');
+            
+            loginBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                loginModal.classList.add('active');
+            });
+            
+            closeLogin.addEventListener('click', function() {
+                loginModal.classList.remove('active');
+            });
+            
+            enrollBtns.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    if(this.getAttribute('href') === '#enroll') {
+                        e.preventDefault();
+                        enrollModal.classList.add('active');
+                    }
+                });
+            });
+            
+            closeEnroll.addEventListener('click', function() {
+                enrollModal.classList.remove('active');
+            });
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(e) {
+                if(e.target === loginModal) {
+                    loginModal.classList.remove('active');
+                }
+                if(e.target === enrollModal) {
+                    enrollModal.classList.remove('active');
+                }
+            });
+            
+            // Form Submission
+            document.getElementById('loginForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Login functionality would be implemented in a live website.');
+                loginModal.classList.remove('active');
+            });
+            
+            document.getElementById('enrollForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your enrollment request! Our team will contact you within 24 hours.');
+                enrollModal.classList.remove('active');
+            });
+            
+            // Course Filtering
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const courseCards = document.querySelectorAll('.course-card');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    // Show/hide course cards based on filter
+                    courseCards.forEach(card => {
+                        if(filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Animated Counter
+            const counters = document.querySelectorAll('.stat-number');
+            const speed = 200;
+            
+            const animateCounters = () => {
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const increment = target / speed;
+                    
+                    if(count < target) {
+                        counter.innerText = Math.ceil(count + increment);
+                        setTimeout(animateCounters, 1);
+                    } else {
+                        counter.innerText = target;
+                    }
+                });
+            };
+            
+            // Trigger counter animation when stats section is in view
+            const statsSection = document.querySelector('.achievements');
+            const observerOptions = {
+                threshold: 0.3
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        animateCounters();
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            
+            observer.observe(statsSection);
+            
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    
+                    // Skip for modal triggers and external links
+                    if(href === '#login' || href === '#enroll' || href === '#readmore' || 
+                       href === '#register' || href === '#profile' || href === '#all-courses' ||
+                       href === '#demo' || href === '#privacy' || href === '#terms' ||
+                       href === '#forgot') {
+                        return;
+                    }
+                    
+                    e.preventDefault();
+                    
+                    const targetId = href.substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Set active navigation link based on scroll position
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            window.addEventListener('scroll', function() {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if(scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if(link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
